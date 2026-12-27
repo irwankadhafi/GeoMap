@@ -1,7 +1,10 @@
 # CSV Sales Map — Peta Penjualan Indonesia
 
-<!-- VIDEO DEMO: hapus baris "Video demo menyusul" lalu tempel link video di bawah ini -->
-_Video demo menyusul._
+
+
+https://github.com/user-attachments/assets/d95313f4-ad21-451b-b578-7322d72ccbc7
+
+
 
 Aplikasi dashboard peta berbasis **HTML, CSS, dan JavaScript** untuk menampilkan visualisasi penjualan per kota di Indonesia. Data dibaca langsung dari file CSV tanpa backend atau database.
 
