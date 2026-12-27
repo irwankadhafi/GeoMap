@@ -1,0 +1,353 @@
+propinsi,kota,category,total_order,qty,gmv,latitude,longitude
+Aceh,Banda Aceh,Elektronik,117,165,153282000,5.548,95.323
+Aceh,Banda Aceh,Fashion,61,135,23438000,5.548,95.323
+Aceh,Banda Aceh,Makanan & Minuman,58,125,6637000,5.548,95.323
+Aceh,Banda Aceh,Kesehatan,142,177,17859000,5.548,95.323
+Aceh,Banda Aceh,Kecantikan,140,397,45861000,5.548,95.323
+Aceh,Banda Aceh,Rumah Tangga,95,229,58980000,5.548,95.323
+Aceh,Banda Aceh,Olahraga,174,336,108266000,5.548,95.323
+Aceh,Banda Aceh,Otomotif,55,159,45855000,5.548,95.323
+Sumatera Utara,Medan,Elektronik,206,277,221044000,3.595,98.672
+Sumatera Utara,Medan,Fashion,609,901,172189000,3.595,98.672
+Sumatera Utara,Medan,Makanan & Minuman,503,946,64348000,3.595,98.672
+Sumatera Utara,Medan,Kesehatan,157,192,20567000,3.595,98.672
+Sumatera Utara,Medan,Kecantikan,528,1054,133947000,3.595,98.672
+Sumatera Utara,Medan,Rumah Tangga,471,966,189652000,3.595,98.672
+Sumatera Utara,Medan,Olahraga,596,1530,361935000,3.595,98.672
+Sumatera Utara,Medan,Otomotif,464,1022,378223000,3.595,98.672
+Sumatera Barat,Padang,Elektronik,278,473,498975000,-0.947,100.417
+Sumatera Barat,Padang,Fashion,95,187,38396000,-0.947,100.417
+Sumatera Barat,Padang,Makanan & Minuman,105,223,11851000,-0.947,100.417
+Sumatera Barat,Padang,Kesehatan,260,703,89241000,-0.947,100.417
+Sumatera Barat,Padang,Kecantikan,322,566,85035000,-0.947,100.417
+Sumatera Barat,Padang,Rumah Tangga,238,551,116322000,-0.947,100.417
+Sumatera Barat,Padang,Olahraga,311,959,252667000,-0.947,100.417
+Sumatera Barat,Padang,Otomotif,259,317,109637000,-0.947,100.417
+Riau,Pekanbaru,Elektronik,254,809,804458000,0.507,101.447
+Riau,Pekanbaru,Fashion,145,276,54692000,0.507,101.447
+Riau,Pekanbaru,Makanan & Minuman,66,136,7740000,0.507,101.447
+Riau,Pekanbaru,Kesehatan,95,116,15948000,0.507,101.447
+Riau,Pekanbaru,Kecantikan,98,158,20816000,0.507,101.447
+Riau,Pekanbaru,Rumah Tangga,321,407,85652000,0.507,101.447
+Riau,Pekanbaru,Olahraga,224,661,200848000,0.507,101.447
+Riau,Pekanbaru,Otomotif,319,537,164286000,0.507,101.447
+Kepulauan Riau,Batam,Elektronik,209,617,645586000,1.130,104.053
+Kepulauan Riau,Batam,Fashion,131,192,31255000,1.130,104.053
+Kepulauan Riau,Batam,Makanan & Minuman,162,343,23746000,1.130,104.053
+Kepulauan Riau,Batam,Kesehatan,173,191,22657000,1.130,104.053
+Kepulauan Riau,Batam,Kecantikan,213,487,80793000,1.130,104.053
+Kepulauan Riau,Batam,Rumah Tangga,333,726,164339000,1.130,104.053
+Kepulauan Riau,Batam,Olahraga,328,397,124358000,1.130,104.053
+Kepulauan Riau,Batam,Otomotif,367,1077,386969000,1.130,104.053
+Jambi,Jambi,Elektronik,133,257,184937000,-1.610,103.613
+Jambi,Jambi,Fashion,187,230,34374000,-1.610,103.613
+Jambi,Jambi,Makanan & Minuman,91,131,8115000,-1.610,103.613
+Jambi,Jambi,Kesehatan,56,61,6354000,-1.610,103.613
+Jambi,Jambi,Kecantikan,67,124,13584000,-1.610,103.613
+Jambi,Jambi,Rumah Tangga,241,575,104671000,-1.610,103.613
+Jambi,Jambi,Olahraga,101,184,46111000,-1.610,103.613
+Jambi,Jambi,Otomotif,72,207,80013000,-1.610,103.613
+Sumatera Selatan,Palembang,Elektronik,249,526,374959000,-2.976,104.775
+Sumatera Selatan,Palembang,Fashion,113,205,33916000,-2.976,104.775
+Sumatera Selatan,Palembang,Makanan & Minuman,385,554,29182000,-2.976,104.775
+Sumatera Selatan,Palembang,Kesehatan,431,952,98928000,-2.976,104.775
+Sumatera Selatan,Palembang,Kecantikan,278,321,44966000,-2.976,104.775
+Sumatera Selatan,Palembang,Rumah Tangga,441,1284,300187000,-2.976,104.775
+Sumatera Selatan,Palembang,Olahraga,172,321,73041000,-2.976,104.775
+Sumatera Selatan,Palembang,Otomotif,364,807,287839000,-2.976,104.775
+Bengkulu,Bengkulu,Elektronik,79,123,121819000,-3.800,102.265
+Bengkulu,Bengkulu,Fashion,177,511,106948000,-3.800,102.265
+Bengkulu,Bengkulu,Makanan & Minuman,152,403,23628000,-3.800,102.265
+Bengkulu,Bengkulu,Kesehatan,107,197,19220000,-3.800,102.265
+Bengkulu,Bengkulu,Kecantikan,34,57,7053000,-3.800,102.265
+Bengkulu,Bengkulu,Rumah Tangga,133,413,86838000,-3.800,102.265
+Bengkulu,Bengkulu,Olahraga,170,539,172337000,-3.800,102.265
+Bengkulu,Bengkulu,Otomotif,84,131,36633000,-3.800,102.265
+Lampung,Bandar Lampung,Elektronik,119,181,166285000,-5.397,105.266
+Lampung,Bandar Lampung,Fashion,330,945,172781000,-5.397,105.266
+Lampung,Bandar Lampung,Makanan & Minuman,255,708,38571000,-5.397,105.266
+Lampung,Bandar Lampung,Kesehatan,258,776,107277000,-5.397,105.266
+Lampung,Bandar Lampung,Kecantikan,285,599,71188000,-5.397,105.266
+Lampung,Bandar Lampung,Rumah Tangga,296,532,129636000,-5.397,105.266
+Lampung,Bandar Lampung,Olahraga,351,677,172609000,-5.397,105.266
+Lampung,Bandar Lampung,Otomotif,344,901,244815000,-5.397,105.266
+Kepulauan Bangka Belitung,Pangkalpinang,Elektronik,49,69,70801000,-2.129,106.114
+Kepulauan Bangka Belitung,Pangkalpinang,Fashion,150,211,44509000,-2.129,106.114
+Kepulauan Bangka Belitung,Pangkalpinang,Makanan & Minuman,177,439,27327000,-2.129,106.114
+Kepulauan Bangka Belitung,Pangkalpinang,Kesehatan,112,154,14902000,-2.129,106.114
+Kepulauan Bangka Belitung,Pangkalpinang,Kecantikan,175,431,60335000,-2.129,106.114
+Kepulauan Bangka Belitung,Pangkalpinang,Rumah Tangga,170,341,85379000,-2.129,106.114
+Kepulauan Bangka Belitung,Pangkalpinang,Olahraga,153,236,56041000,-2.129,106.114
+Kepulauan Bangka Belitung,Pangkalpinang,Otomotif,73,117,38587000,-2.129,106.114
+Jawa Barat,Bandung,Elektronik,509,1398,1007380000,-6.917,107.619
+Jawa Barat,Bandung,Fashion,513,832,138469000,-6.917,107.619
+Jawa Barat,Bandung,Makanan & Minuman,656,1421,97239000,-6.917,107.619
+Jawa Barat,Bandung,Kesehatan,647,1951,233993000,-6.917,107.619
+Jawa Barat,Bandung,Kecantikan,548,1184,164710000,-6.917,107.619
+Jawa Barat,Bandung,Rumah Tangga,602,1234,269500000,-6.917,107.619
+Jawa Barat,Bandung,Olahraga,457,1406,407470000,-6.917,107.619
+Jawa Barat,Bandung,Otomotif,726,2235,635216000,-6.917,107.619
+Jawa Barat,Bekasi,Elektronik,455,1401,1402821000,-6.238,106.975
+Jawa Barat,Bekasi,Fashion,202,273,49088000,-6.238,106.975
+Jawa Barat,Bekasi,Makanan & Minuman,163,261,14130000,-6.238,106.975
+Jawa Barat,Bekasi,Kesehatan,521,1430,206548000,-6.238,106.975
+Jawa Barat,Bekasi,Kecantikan,212,552,81757000,-6.238,106.975
+Jawa Barat,Bekasi,Rumah Tangga,205,605,156956000,-6.238,106.975
+Jawa Barat,Bekasi,Olahraga,251,778,198075000,-6.238,106.975
+Jawa Barat,Bekasi,Otomotif,412,1309,476640000,-6.238,106.975
+Jawa Barat,Bogor,Elektronik,162,325,285096000,-6.595,106.816
+Jawa Barat,Bogor,Fashion,242,365,61977000,-6.595,106.816
+Jawa Barat,Bogor,Makanan & Minuman,414,472,32193000,-6.595,106.816
+Jawa Barat,Bogor,Kesehatan,288,327,37245000,-6.595,106.816
+Jawa Barat,Bogor,Kecantikan,370,805,90084000,-6.595,106.816
+Jawa Barat,Bogor,Rumah Tangga,533,1468,381423000,-6.595,106.816
+Jawa Barat,Bogor,Olahraga,137,227,48267000,-6.595,106.816
+Jawa Barat,Bogor,Otomotif,440,733,195031000,-6.595,106.816
+Banten,Tangerang,Elektronik,373,1124,1116423000,-6.178,106.630
+Banten,Tangerang,Fashion,275,388,84759000,-6.178,106.630
+Banten,Tangerang,Makanan & Minuman,462,1187,64830000,-6.178,106.630
+Banten,Tangerang,Kesehatan,154,391,46516000,-6.178,106.630
+Banten,Tangerang,Kecantikan,163,500,73271000,-6.178,106.630
+Banten,Tangerang,Rumah Tangga,600,765,190418000,-6.178,106.630
+Banten,Tangerang,Olahraga,159,462,120624000,-6.178,106.630
+Banten,Tangerang,Otomotif,323,730,275407000,-6.178,106.630
+Jawa Tengah,Semarang,Elektronik,210,287,253003000,-6.967,110.420
+Jawa Tengah,Semarang,Fashion,197,261,40997000,-6.967,110.420
+Jawa Tengah,Semarang,Makanan & Minuman,112,170,10391000,-6.967,110.420
+Jawa Tengah,Semarang,Kesehatan,227,611,68222000,-6.967,110.420
+Jawa Tengah,Semarang,Kecantikan,315,464,59893000,-6.967,110.420
+Jawa Tengah,Semarang,Rumah Tangga,98,159,26942000,-6.967,110.420
+Jawa Tengah,Semarang,Olahraga,419,945,217507000,-6.967,110.420
+Jawa Tengah,Semarang,Otomotif,303,928,243902000,-6.967,110.420
+Jawa Tengah,Surakarta,Elektronik,305,612,532034000,-7.575,110.824
+Jawa Tengah,Surakarta,Fashion,310,596,110284000,-7.575,110.824
+Jawa Tengah,Surakarta,Makanan & Minuman,266,841,52162000,-7.575,110.824
+Jawa Tengah,Surakarta,Kesehatan,309,798,104013000,-7.575,110.824
+Jawa Tengah,Surakarta,Kecantikan,181,331,36841000,-7.575,110.824
+Jawa Tengah,Surakarta,Rumah Tangga,98,122,29037000,-7.575,110.824
+Jawa Tengah,Surakarta,Olahraga,136,196,42705000,-7.575,110.824
+Jawa Tengah,Surakarta,Otomotif,312,913,311826000,-7.575,110.824
+DI Yogyakarta,Yogyakarta,Elektronik,180,289,228915000,-7.795,110.370
+DI Yogyakarta,Yogyakarta,Fashion,247,353,63579000,-7.795,110.370
+DI Yogyakarta,Yogyakarta,Makanan & Minuman,173,539,43362000,-7.795,110.370
+DI Yogyakarta,Yogyakarta,Kesehatan,280,451,66813000,-7.795,110.370
+DI Yogyakarta,Yogyakarta,Kecantikan,191,353,38146000,-7.795,110.370
+DI Yogyakarta,Yogyakarta,Rumah Tangga,218,457,98488000,-7.795,110.370
+DI Yogyakarta,Yogyakarta,Olahraga,150,323,67371000,-7.795,110.370
+DI Yogyakarta,Yogyakarta,Otomotif,174,224,68035000,-7.795,110.370
+Jawa Timur,Surabaya,Elektronik,199,228,181573000,-7.257,112.752
+Jawa Timur,Surabaya,Fashion,357,831,155284000,-7.257,112.752
+Jawa Timur,Surabaya,Makanan & Minuman,784,1944,141800000,-7.257,112.752
+Jawa Timur,Surabaya,Kesehatan,890,1707,193934000,-7.257,112.752
+Jawa Timur,Surabaya,Kecantikan,977,1381,209901000,-7.257,112.752
+Jawa Timur,Surabaya,Rumah Tangga,695,828,204462000,-7.257,112.752
+Jawa Timur,Surabaya,Olahraga,900,2175,639147000,-7.257,112.752
+Jawa Timur,Surabaya,Otomotif,835,1162,373076000,-7.257,112.752
+Jawa Timur,Malang,Elektronik,264,753,743805000,-7.977,112.634
+Jawa Timur,Malang,Fashion,384,893,193173000,-7.977,112.634
+Jawa Timur,Malang,Makanan & Minuman,331,846,49681000,-7.977,112.634
+Jawa Timur,Malang,Kesehatan,86,118,13626000,-7.977,112.634
+Jawa Timur,Malang,Kecantikan,114,325,46127000,-7.977,112.634
+Jawa Timur,Malang,Rumah Tangga,310,748,173777000,-7.977,112.634
+Jawa Timur,Malang,Olahraga,258,285,85879000,-7.977,112.634
+Jawa Timur,Malang,Otomotif,355,765,246835000,-7.977,112.634
+Bali,Denpasar,Elektronik,451,558,536696000,-8.670,115.213
+Bali,Denpasar,Fashion,237,297,49156000,-8.670,115.213
+Bali,Denpasar,Makanan & Minuman,487,745,54861000,-8.670,115.213
+Bali,Denpasar,Kesehatan,617,1318,153755000,-8.670,115.213
+Bali,Denpasar,Kecantikan,356,902,139443000,-8.670,115.213
+Bali,Denpasar,Rumah Tangga,428,1048,183736000,-8.670,115.213
+Bali,Denpasar,Olahraga,182,297,87602000,-8.670,115.213
+Bali,Denpasar,Otomotif,264,605,151092000,-8.670,115.213
+Nusa Tenggara Barat,Mataram,Elektronik,58,96,89955000,-8.583,116.117
+Nusa Tenggara Barat,Mataram,Fashion,200,503,84282000,-8.583,116.117
+Nusa Tenggara Barat,Mataram,Makanan & Minuman,161,334,21923000,-8.583,116.117
+Nusa Tenggara Barat,Mataram,Kesehatan,71,211,22526000,-8.583,116.117
+Nusa Tenggara Barat,Mataram,Kecantikan,265,812,88559000,-8.583,116.117
+Nusa Tenggara Barat,Mataram,Rumah Tangga,148,417,108205000,-8.583,116.117
+Nusa Tenggara Barat,Mataram,Olahraga,146,242,56277000,-8.583,116.117
+Nusa Tenggara Barat,Mataram,Otomotif,257,396,130329000,-8.583,116.117
+Nusa Tenggara Timur,Kupang,Elektronik,51,112,116975000,-10.177,123.607
+Nusa Tenggara Timur,Kupang,Fashion,49,138,25558000,-10.177,123.607
+Nusa Tenggara Timur,Kupang,Makanan & Minuman,163,420,24682000,-10.177,123.607
+Nusa Tenggara Timur,Kupang,Kesehatan,164,347,33777000,-10.177,123.607
+Nusa Tenggara Timur,Kupang,Kecantikan,30,63,8529000,-10.177,123.607
+Nusa Tenggara Timur,Kupang,Rumah Tangga,75,104,20852000,-10.177,123.607
+Nusa Tenggara Timur,Kupang,Olahraga,77,220,45804000,-10.177,123.607
+Nusa Tenggara Timur,Kupang,Otomotif,142,406,107486000,-10.177,123.607
+Kalimantan Barat,Pontianak,Elektronik,253,657,673325000,-0.026,109.343
+Kalimantan Barat,Pontianak,Fashion,110,206,36219000,-0.026,109.343
+Kalimantan Barat,Pontianak,Makanan & Minuman,269,628,39281000,-0.026,109.343
+Kalimantan Barat,Pontianak,Kesehatan,141,236,23271000,-0.026,109.343
+Kalimantan Barat,Pontianak,Kecantikan,67,191,23942000,-0.026,109.343
+Kalimantan Barat,Pontianak,Rumah Tangga,255,414,79948000,-0.026,109.343
+Kalimantan Barat,Pontianak,Olahraga,159,238,59900000,-0.026,109.343
+Kalimantan Barat,Pontianak,Otomotif,260,768,277454000,-0.026,109.343
+Kalimantan Tengah,Palangka Raya,Elektronik,124,374,388891000,-2.208,113.916
+Kalimantan Tengah,Palangka Raya,Fashion,112,292,43218000,-2.208,113.916
+Kalimantan Tengah,Palangka Raya,Makanan & Minuman,139,284,21020000,-2.208,113.916
+Kalimantan Tengah,Palangka Raya,Kesehatan,126,214,21109000,-2.208,113.916
+Kalimantan Tengah,Palangka Raya,Kecantikan,169,231,31574000,-2.208,113.916
+Kalimantan Tengah,Palangka Raya,Rumah Tangga,81,139,33059000,-2.208,113.916
+Kalimantan Tengah,Palangka Raya,Olahraga,176,289,82293000,-2.208,113.916
+Kalimantan Tengah,Palangka Raya,Otomotif,75,170,51512000,-2.208,113.916
+Kalimantan Selatan,Banjarmasin,Elektronik,110,158,120002000,-3.319,114.592
+Kalimantan Selatan,Banjarmasin,Fashion,331,709,114731000,-3.319,114.592
+Kalimantan Selatan,Banjarmasin,Makanan & Minuman,331,1056,68810000,-3.319,114.592
+Kalimantan Selatan,Banjarmasin,Kesehatan,101,151,15235000,-3.319,114.592
+Kalimantan Selatan,Banjarmasin,Kecantikan,162,209,25608000,-3.319,114.592
+Kalimantan Selatan,Banjarmasin,Rumah Tangga,137,314,79079000,-3.319,114.592
+Kalimantan Selatan,Banjarmasin,Olahraga,284,558,143084000,-3.319,114.592
+Kalimantan Selatan,Banjarmasin,Otomotif,217,410,121023000,-3.319,114.592
+Kalimantan Timur,Balikpapan,Elektronik,98,164,172222000,-1.265,116.831
+Kalimantan Timur,Balikpapan,Fashion,122,263,51284000,-1.265,116.831
+Kalimantan Timur,Balikpapan,Makanan & Minuman,398,618,37035000,-1.265,116.831
+Kalimantan Timur,Balikpapan,Kesehatan,168,325,39024000,-1.265,116.831
+Kalimantan Timur,Balikpapan,Kecantikan,432,1245,200480000,-1.265,116.831
+Kalimantan Timur,Balikpapan,Rumah Tangga,83,96,22564000,-1.265,116.831
+Kalimantan Timur,Balikpapan,Olahraga,410,858,237408000,-1.265,116.831
+Kalimantan Timur,Balikpapan,Otomotif,75,144,54330000,-1.265,116.831
+Kalimantan Utara,Tanjung Selor,Elektronik,76,220,231414000,2.837,117.365
+Kalimantan Utara,Tanjung Selor,Fashion,33,43,6729000,2.837,117.365
+Kalimantan Utara,Tanjung Selor,Makanan & Minuman,54,136,10817000,2.837,117.365
+Kalimantan Utara,Tanjung Selor,Kesehatan,69,169,23203000,2.837,117.365
+Kalimantan Utara,Tanjung Selor,Kecantikan,49,110,12144000,2.837,117.365
+Kalimantan Utara,Tanjung Selor,Rumah Tangga,73,115,29317000,2.837,117.365
+Kalimantan Utara,Tanjung Selor,Olahraga,63,109,24303000,2.837,117.365
+Kalimantan Utara,Tanjung Selor,Otomotif,33,80,27636000,2.837,117.365
+Sulawesi Utara,Manado,Elektronik,70,87,76611000,1.475,124.842
+Sulawesi Utara,Manado,Fashion,176,337,54631000,1.475,124.842
+Sulawesi Utara,Manado,Makanan & Minuman,180,201,12224000,1.475,124.842
+Sulawesi Utara,Manado,Kesehatan,148,460,60171000,1.475,124.842
+Sulawesi Utara,Manado,Kecantikan,243,509,62231000,1.475,124.842
+Sulawesi Utara,Manado,Rumah Tangga,100,311,72957000,1.475,124.842
+Sulawesi Utara,Manado,Olahraga,114,130,34619000,1.475,124.842
+Sulawesi Utara,Manado,Otomotif,196,388,110148000,1.475,124.842
+Gorontalo,Gorontalo,Elektronik,97,295,226189000,0.544,123.060
+Gorontalo,Gorontalo,Fashion,26,47,8369000,0.544,123.060
+Gorontalo,Gorontalo,Makanan & Minuman,99,150,11297000,0.544,123.060
+Gorontalo,Gorontalo,Kesehatan,105,226,24200000,0.544,123.060
+Gorontalo,Gorontalo,Kecantikan,131,229,36139000,0.544,123.060
+Gorontalo,Gorontalo,Rumah Tangga,48,75,17989000,0.544,123.060
+Gorontalo,Gorontalo,Olahraga,55,170,45220000,0.544,123.060
+Gorontalo,Gorontalo,Otomotif,43,67,20513000,0.544,123.060
+Sulawesi Tengah,Palu,Elektronik,129,398,292924000,-0.900,119.871
+Sulawesi Tengah,Palu,Fashion,89,137,30537000,-0.900,119.871
+Sulawesi Tengah,Palu,Makanan & Minuman,51,61,3279000,-0.900,119.871
+Sulawesi Tengah,Palu,Kesehatan,88,262,37652000,-0.900,119.871
+Sulawesi Tengah,Palu,Kecantikan,139,444,73079000,-0.900,119.871
+Sulawesi Tengah,Palu,Rumah Tangga,79,117,30003000,-0.900,119.871
+Sulawesi Tengah,Palu,Olahraga,141,164,46861000,-0.900,119.871
+Sulawesi Tengah,Palu,Otomotif,86,162,47672000,-0.900,119.871
+Sulawesi Barat,Mamuju,Elektronik,27,29,22823000,-2.675,118.889
+Sulawesi Barat,Mamuju,Fashion,41,127,19560000,-2.675,118.889
+Sulawesi Barat,Mamuju,Makanan & Minuman,87,133,8303000,-2.675,118.889
+Sulawesi Barat,Mamuju,Kesehatan,76,214,25541000,-2.675,118.889
+Sulawesi Barat,Mamuju,Kecantikan,18,37,4833000,-2.675,118.889
+Sulawesi Barat,Mamuju,Rumah Tangga,83,124,25100000,-2.675,118.889
+Sulawesi Barat,Mamuju,Olahraga,82,95,24326000,-2.675,118.889
+Sulawesi Barat,Mamuju,Otomotif,75,203,51495000,-2.675,118.889
+Sulawesi Selatan,Makassar,Elektronik,123,151,155821000,-5.148,119.432
+Sulawesi Selatan,Makassar,Fashion,239,637,138090000,-5.148,119.432
+Sulawesi Selatan,Makassar,Makanan & Minuman,283,473,37845000,-5.148,119.432
+Sulawesi Selatan,Makassar,Kesehatan,428,706,95097000,-5.148,119.432
+Sulawesi Selatan,Makassar,Kecantikan,271,454,49136000,-5.148,119.432
+Sulawesi Selatan,Makassar,Rumah Tangga,501,1515,345285000,-5.148,119.432
+Sulawesi Selatan,Makassar,Olahraga,600,690,162400000,-5.148,119.432
+Sulawesi Selatan,Makassar,Otomotif,354,1100,419177000,-5.148,119.432
+Sulawesi Tenggara,Kendari,Elektronik,87,141,119067000,-3.998,122.513
+Sulawesi Tenggara,Kendari,Fashion,104,317,50345000,-3.998,122.513
+Sulawesi Tenggara,Kendari,Makanan & Minuman,150,397,30198000,-3.998,122.513
+Sulawesi Tenggara,Kendari,Kesehatan,145,344,39113000,-3.998,122.513
+Sulawesi Tenggara,Kendari,Kecantikan,77,143,22239000,-3.998,122.513
+Sulawesi Tenggara,Kendari,Rumah Tangga,41,62,14827000,-3.998,122.513
+Sulawesi Tenggara,Kendari,Olahraga,67,82,17380000,-3.998,122.513
+Sulawesi Tenggara,Kendari,Otomotif,112,199,76564000,-3.998,122.513
+Maluku,Ambon,Elektronik,162,514,401598000,-3.656,128.190
+Maluku,Ambon,Fashion,42,54,9956000,-3.656,128.190
+Maluku,Ambon,Makanan & Minuman,136,277,16301000,-3.656,128.190
+Maluku,Ambon,Kesehatan,92,221,29260000,-3.656,128.190
+Maluku,Ambon,Kecantikan,142,408,60532000,-3.656,128.190
+Maluku,Ambon,Rumah Tangga,48,137,26819000,-3.656,128.190
+Maluku,Ambon,Olahraga,115,216,63580000,-3.656,128.190
+Maluku,Ambon,Otomotif,59,95,26811000,-3.656,128.190
+Maluku Utara,Ternate,Elektronik,39,115,103637000,0.790,127.385
+Maluku Utara,Ternate,Fashion,59,113,25355000,0.790,127.385
+Maluku Utara,Ternate,Makanan & Minuman,79,125,9455000,0.790,127.385
+Maluku Utara,Ternate,Kesehatan,95,302,30660000,0.790,127.385
+Maluku Utara,Ternate,Kecantikan,75,211,33562000,0.790,127.385
+Maluku Utara,Ternate,Rumah Tangga,125,148,28971000,0.790,127.385
+Maluku Utara,Ternate,Olahraga,35,52,16735000,0.790,127.385
+Maluku Utara,Ternate,Otomotif,88,268,80380000,0.790,127.385
+Papua Barat,Manokwari,Elektronik,79,161,125488000,-0.861,134.062
+Papua Barat,Manokwari,Fashion,73,225,34327000,-0.861,134.062
+Papua Barat,Manokwari,Makanan & Minuman,59,141,8229000,-0.861,134.062
+Papua Barat,Manokwari,Kesehatan,42,58,6206000,-0.861,134.062
+Papua Barat,Manokwari,Kecantikan,34,80,11806000,-0.861,134.062
+Papua Barat,Manokwari,Rumah Tangga,30,33,6564000,-0.861,134.062
+Papua Barat,Manokwari,Olahraga,65,96,23474000,-0.861,134.062
+Papua Barat,Manokwari,Otomotif,30,83,26929000,-0.861,134.062
+Papua,Jayapura,Elektronik,39,51,42391000,-2.533,140.717
+Papua,Jayapura,Fashion,112,273,41327000,-2.533,140.717
+Papua,Jayapura,Makanan & Minuman,54,138,8830000,-2.533,140.717
+Papua,Jayapura,Kesehatan,72,125,18434000,-2.533,140.717
+Papua,Jayapura,Kecantikan,76,174,22567000,-2.533,140.717
+Papua,Jayapura,Rumah Tangga,92,268,70264000,-2.533,140.717
+Papua,Jayapura,Olahraga,84,127,37233000,-2.533,140.717
+Papua,Jayapura,Otomotif,60,66,24669000,-2.533,140.717
+DKI Jakarta,Jakarta Pusat,Elektronik,112,222,162405000,-6.186,106.834
+DKI Jakarta,Jakarta Pusat,Fashion,291,537,97417000,-6.186,106.834
+DKI Jakarta,Jakarta Pusat,Makanan & Minuman,254,762,49035000,-6.186,106.834
+DKI Jakarta,Jakarta Pusat,Kesehatan,276,594,74195000,-6.186,106.834
+DKI Jakarta,Jakarta Pusat,Kecantikan,183,209,28219000,-6.186,106.834
+DKI Jakarta,Jakarta Pusat,Rumah Tangga,102,113,27600000,-6.186,106.834
+DKI Jakarta,Jakarta Pusat,Olahraga,74,155,45533000,-6.186,106.834
+DKI Jakarta,Jakarta Pusat,Otomotif,192,344,110270000,-6.186,106.834
+DKI Jakarta,Jakarta Utara,Elektronik,126,249,182253000,-6.138,106.863
+DKI Jakarta,Jakarta Utara,Fashion,335,618,111982000,-6.138,106.863
+DKI Jakarta,Jakarta Utara,Makanan & Minuman,144,433,27881000,-6.138,106.863
+DKI Jakarta,Jakarta Utara,Kesehatan,245,529,65982000,-6.138,106.863
+DKI Jakarta,Jakarta Utara,Kecantikan,133,151,20411000,-6.138,106.863
+DKI Jakarta,Jakarta Utara,Rumah Tangga,116,129,31465000,-6.138,106.863
+DKI Jakarta,Jakarta Utara,Olahraga,106,222,65089000,-6.138,106.863
+DKI Jakarta,Jakarta Utara,Otomotif,132,237,75989000,-6.138,106.863
+DKI Jakarta,Jakarta Barat,Elektronik,153,303,221649000,-6.168,106.759
+DKI Jakarta,Jakarta Barat,Fashion,367,677,122711000,-6.168,106.759
+DKI Jakarta,Jakarta Barat,Makanan & Minuman,218,655,42147000,-6.168,106.759
+DKI Jakarta,Jakarta Barat,Kesehatan,304,655,81784000,-6.168,106.759
+DKI Jakarta,Jakarta Barat,Kecantikan,141,160,21662000,-6.168,106.759
+DKI Jakarta,Jakarta Barat,Rumah Tangga,65,72,17648000,-6.168,106.759
+DKI Jakarta,Jakarta Barat,Olahraga,95,200,58745000,-6.168,106.759
+DKI Jakarta,Jakarta Barat,Otomotif,135,241,77277000,-6.168,106.759
+DKI Jakarta,Jakarta Selatan,Elektronik,92,182,133089000,-6.261,106.811
+DKI Jakarta,Jakarta Selatan,Fashion,232,428,77566000,-6.261,106.811
+DKI Jakarta,Jakarta Selatan,Makanan & Minuman,136,408,26249000,-6.261,106.811
+DKI Jakarta,Jakarta Selatan,Kesehatan,276,594,74109000,-6.261,106.811
+DKI Jakarta,Jakarta Selatan,Kecantikan,175,200,26959000,-6.261,106.811
+DKI Jakarta,Jakarta Selatan,Rumah Tangga,118,131,32035000,-6.261,106.811
+DKI Jakarta,Jakarta Selatan,Olahraga,95,199,58389000,-6.261,106.811
+DKI Jakarta,Jakarta Selatan,Otomotif,209,373,119633000,-6.261,106.811
+DKI Jakarta,Jakarta Timur,Elektronik,116,229,167704000,-6.225,106.9
+DKI Jakarta,Jakarta Timur,Fashion,311,573,103830000,-6.225,106.9
+DKI Jakarta,Jakarta Timur,Makanan & Minuman,192,577,37137000,-6.225,106.9
+DKI Jakarta,Jakarta Timur,Kesehatan,240,518,64704000,-6.225,106.9
+DKI Jakarta,Jakarta Timur,Kecantikan,243,277,37386000,-6.225,106.9
+DKI Jakarta,Jakarta Timur,Rumah Tangga,128,142,34699000,-6.225,106.9
+DKI Jakarta,Jakarta Timur,Olahraga,115,241,70730000,-6.225,106.9
+DKI Jakarta,Jakarta Timur,Otomotif,218,388,124558000,-6.225,106.9
+Banten,Tangerang Selatan,Elektronik,101,201,147074000,-6.289,106.718
+Banten,Tangerang Selatan,Fashion,230,424,76800000,-6.289,106.718
+Banten,Tangerang Selatan,Makanan & Minuman,170,510,32849000,-6.289,106.718
+Banten,Tangerang Selatan,Kesehatan,201,434,54178000,-6.289,106.718
+Banten,Tangerang Selatan,Kecantikan,215,245,33056000,-6.289,106.718
+Banten,Tangerang Selatan,Rumah Tangga,90,99,24349000,-6.289,106.718
+Banten,Tangerang Selatan,Olahraga,115,242,70975000,-6.289,106.718
+Banten,Tangerang Selatan,Otomotif,176,315,101124000,-6.289,106.718
+Jawa Barat,Depok,Elektronik,151,299,218948000,-6.402,106.794
+Jawa Barat,Depok,Fashion,345,637,115375000,-6.402,106.794
+Jawa Barat,Depok,Makanan & Minuman,132,396,25497000,-6.402,106.794
+Jawa Barat,Depok,Kesehatan,228,491,61239000,-6.402,106.794
+Jawa Barat,Depok,Kecantikan,232,265,35750000,-6.402,106.794
+Jawa Barat,Depok,Rumah Tangga,94,104,25559000,-6.402,106.794
+Jawa Barat,Depok,Olahraga,124,259,76117000,-6.402,106.794
+Jawa Barat,Depok,Otomotif,178,318,101920000,-6.402,106.794

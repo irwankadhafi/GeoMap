@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peta Penjualan Indonesia</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.0/dist/maplibre-gl.css">
+<style>
+:root{--bg:#eef3f4;--card:#fff;--ink:#12343b;--mute:#5c7378;--sea:#0f766e;--hot:#e0672b;--line:#d3dfe1;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0c1f23;--card:#132d33;--ink:#e5f0f1;--mute:#9bb4b8;--sea:#2dd4bf;--line:#26464d;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;padding:20px;background:var(--bg);color:var(--ink);font:14px/1.5 "Segoe UI",system-ui,sans-serif}
+h1{margin:0 0 12px;font-size:24px}h2{font-size:15px;margin:0 0 10px}
+.bar,.kpi{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+select,input{padding:7px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+.kpi div,section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}
+.kpi div{flex:1;min-width:150px;color:var(--mute)}.kpi b{display:block;font-size:22px;color:var(--ink)}
+#map{height:480px;border-radius:8px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px;margin-bottom:12px}
+.row{display:grid;grid-template-columns:130px 1fr 90px;gap:8px;align-items:center;margin:4px 0}
+.row i{height:10px;background:var(--sea);border-radius:3px}.row span:last-child{text-align:right}
+.scroll{overflow:auto;max-height:400px}
+table{width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{position:sticky;top:0;background:var(--card);cursor:pointer}.n{text-align:right}
+#load{display:none;background:var(--card);border:1px solid var(--hot);padding:12px;border-radius:8px;margin-bottom:12px}
+</style>
+</head>
+<body>
+<h1>Peta Penjualan Indonesia</h1>
+<div id="load">CSV tidak bisa dibaca otomatis. Pilih file <b>data_penjualan.csv</b>: <input type="file" id="file" accept=".csv"></div>
+<div class="bar">
+  <select id="propinsi" aria-label="Propinsi"></select>
+  <select id="kota" aria-label="Kota"></select>
+  <select id="category" aria-label="Category"></select>
+  <select id="metric" aria-label="Ukuran peta">
+    <option value="gmv">Ukur berdasarkan GMV</option>
+    <option value="total_order">Ukur berdasarkan Total Order</option>
+    <option value="qty">Ukur berdasarkan Qty</option>
+  </select>
+</div>
+<div class="kpi">
+  <div>Total order<b id="kOrder">-</b></div>
+  <div>Qty<b id="kQty">-</b></div>
+  <div>GMV<b id="kGmv">-</b></div>
+  <div>Jumlah kota<b id="kKota">-</b></div>
+</div>
+<div id="map"></div>
+<div class="grid">
+  <section><h2>10 kota teratas</h2><div id="topKota"></div></section>
+  <section><h2>Penjualan per category</h2><div id="topCat"></div></section>
+</div>
+<section><h2>Detail data</h2><div class="scroll"><table><thead><tr>
+  <th data-k="propinsi">Propinsi</th><th data-k="kota">Kota</th><th data-k="category">Category</th>
+  <th class="n" data-k="total_order">Total Order</th><th class="n" data-k="qty">Qty</th><th class="n" data-k="gmv">GMV</th>
+</tr></thead><tbody id="tbody"></tbody></table></div></section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
