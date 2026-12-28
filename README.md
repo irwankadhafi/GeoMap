@@ -75,6 +75,9 @@ Banten,Tangerang Selatan,Elektronik,120,250,212500000,-6.289,106.718
 
 Jangan gunakan "Rp" atau pemisah ribuan pada kolom angka. Nama kota harus unik karena data digabungkan berdasarkan nama kota.
 
+<img width="1896" height="946" alt="geomap" src="https://github.com/user-attachments/assets/9a52b533-4657-4479-896e-7efd773a6347" />
+
+
 ## Logika Visualisasi
 
 1. Aplikasi mengambil dataset menggunakan `fetch()` dan memprosesnya dengan PapaParse.
